@@ -1,0 +1,1 @@
+<view class="content"><view class="banner"><image class="bg" src="https://img-shop.qmimg.cn/s23107/2020/04/26/3eb7808bf105262604.jpg"></image><view class="intro"><view class="greet">{{"您好，"+(isLogin?userInfo.nickName:'游客')}}</view><view class="note">一杯奶茶，一口软欧包，在奈雪遇见两种美好</view></view><view class="content"></view></view></view>
