@@ -14,7 +14,7 @@
 						v-for="(address, index) in addressList"
 						:key="index"
 					>
-						<view class="adress" @click="tapAddress(address)">
+						<view class="address" @click="tapAddress(address)">
 							<view class="left flex-fill overflow-hidden mr-20">
 								<view class="font-size-lg font-weight-bold text-truncate" style="margin-bottom: 10rpx;">
 									{{ address.street }}
@@ -23,12 +23,8 @@
 									{{ address.accept_name }}{{ !address.gender ? '先生' : '女士' }}
 									{{ address.mobile }}
 								</view>
-								<view class="font-size-sm text-color-assist">
-									{{ address.accept_name }}{{ !address.gender ? '先生' : '女士' }}
-									{{ address.mobile }}
-								</view>
 							</view>
-							<image src="../../static/images/edit.png" class="edit-icon" @click="edit(address)"></image>
+							<image src="/static/images/edit.png" class="edit-icon" @click="edit(address)" ></image>
 						</view>
 					</uni-swipe-action-item>
 				</uni-swipe-action>
@@ -155,60 +151,59 @@ export default {
 	}
 };
 </script>
-
 <style lang="scss" scoped>
-.main {
-	width: 100%;
-	padding: 30rpx;
-	display: flex;
-	flex-direction: column;
-
-	.address-wrapper {
-		margin-bottom: 30rpx;
-	}
-
-	.address {
+	.main {
 		width: 100%;
-		padding: 40rpx 30rpx;
-		background-color: #ffffff;
+		padding: 30rpx;
 		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		margin-bottom: 10rpx;
-
-		.right {
-			flex: 1;
-			overflow: hidden;
+		flex-direction: column;
+		
+		.address-wrapper {
+			margin-bottom: 30rpx;
+		}
+		
+		.address {
+			width: 100%;
+			padding: 40rpx 30rpx;
+			background-color: #FFFFFF;
 			display: flex;
-			flex-direction: column;
+			justify-content: space-between;
+			align-items: center;
+			margin-bottom: 10rpx;
+			
+			.right {
+				flex: 1;
+				overflow: hidden;
+				display: flex;
+				flex-direction: column;
+			}
+			
+			.edit-icon {
+				width: 50rpx;
+				height: 50rpx;
+				flex-shrink: 0;
+			}
 		}
-
-		.edit-icon {
-			width: 50rpx;
-			height: 50rpx;
-			flex-shrink: 0;
-		}
-	}
-
-	.address-button {
-		height: 100rpx;
-		position: fixed;
-		bottom: 0;
-		left: 0;
-		right: 0;
-		padding: 10rpx 0;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-
-		button {
-			height: 80rpx;
-			width: 80%;
-			border-radius: 50rem !important;
+		
+		.address-button {
+			height: 100rpx;
+			position: fixed;
+			bottom: 0;
+			left: 0;
+			right: 0;
+			padding: 10rpx 0;
 			display: flex;
 			align-items: center;
 			justify-content: center;
+			
+			button {
+				height: 80rpx;
+				width: 80%;
+				border-radius: 50rem !important;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
 		}
 	}
-}
 </style>

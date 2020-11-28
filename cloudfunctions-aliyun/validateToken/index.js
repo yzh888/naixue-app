@@ -17,7 +17,7 @@ exports.main = async (event, context) => {
 	const userInfoDB = userInDB.data[0]
 	let userInfoDecode
 	userInfoDecode = jwt.decode(token, userInfoDB.tokenSecret)
-	if(userInfoDB.exp>Date.now()&&userInfoDecode == userFromToken){
+	if(userInfoDB.exp>Date.now()&&userInfoDecode == openId){
 		return {
 			status:0,
 			openId:userInfoDecode,

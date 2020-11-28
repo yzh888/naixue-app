@@ -41,7 +41,7 @@
 .main .address.data-v-db675620 {
   width: 100%;
   padding: 40rpx 30rpx;
-  background-color: #ffffff;
+  background-color: #FFFFFF;
   display: -webkit-box;
   display: -webkit-flex;
   display: flex;
