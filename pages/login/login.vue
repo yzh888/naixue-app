@@ -62,10 +62,10 @@ export default {
 		return {};
 	},
 	computed: {
-		...mapState(['userInfo', 'isLogin'])
+		// ...mapState(['userInfo', 'isLogin'])
 	},
 	methods: {
-		...mapMutations(['login']),
+		...mapMutations(['Login']),
 		wxLogin(e){
 			const that = this;
 			let userInfo = e.detail.userInfo;
@@ -73,9 +73,9 @@ export default {
 			uni.showLoading({
 				title:'登陆中...'
 			});
-			return new Promise((resolve,reject)=>{
+			return new Promise((resolve, reject)=>{
 				uni.login({
-					provider:'weixin',
+					provider: 'weixin',
 					success(login_res) {
 						if(login_res.code){
 							resolve(login_res.code);
@@ -97,14 +97,15 @@ export default {
 						userInfo
 					}
 				});
-			}).then(res=>{
+			})
+			.then(res=>{
 				uni.hideLoading();
 				console.log(res);
-				if(res.result.status!==0){
+				if(res.result.status !== 0){
 					return Promise.reject(new Error(res.result.msg));
 				}
-				console.log(res.result.data);
-				that.login(res.result.data);
+				// console.log("userInfo:"+this.store.state.userInfo);
+				that.Login(res.result.data);
 				uni.setStorage({
 					key:'token',
 					data:res.result.token
@@ -120,14 +121,9 @@ export default {
 				console.log(err);
 				uni.hideLoading();
 				uni.showModal({
-					content:'出现错误，稍后再试'+err.message,
-					showCancel:false
+					content:'出现错误，稍后再试' + err.message,
+					showCancel: false
 				});
-			});
-		},
-		login() {
-			uni.navigateTo({
-				url: '/pages/index/index'
 			});
 		}
 	}
