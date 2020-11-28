@@ -3,8 +3,8 @@ const crypto = require('crypto');
 const jwt = require('jwt-simple');
 const db = uniCloud.database();
 const loginConfig = {
-	appId: 'wxd4f8f5af3a2ee480',
-	appSecret: 'c17a2fab05d5ad245c29a14664fca13a'
+	appId: 'wxd5a1a667410a08db',
+	appSecret: 'f5ec8180a6f93c737bcd1a28d40063c0'
 };
 exports.main = async (event, context) => {
 	let data = {
@@ -46,7 +46,8 @@ exports.main = async (event, context) => {
 		level: '',
 		pointNum: '',
 		createTime: time,
-		lastLoginTime: time
+		lastLoginTime: time,
+		needValue:''
 	}
 
 	let userUpdate = {
@@ -86,7 +87,8 @@ exports.main = async (event, context) => {
 		giftBalance: 1,
 		level: 1,
 		pointNum: 1,
-		gender: 1
+		gender: 1,
+		needValue:1
 	};
 
 

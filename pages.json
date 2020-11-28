@@ -29,13 +29,34 @@
 		}
 	    ,{
             "path" : "pages/login/login",
-            "style" :                                                                                    
-            {
-                "navigationBarTitleText": "",
-                "enablePullDownRefresh": false
+            "style": {
+            	"navigationBarBackgroundColor": "#F8F8F8",
+            	"navigationBarTextStyle": "black",
+            	"navigationBarTitleText": "登录"
             }
-            
         }
+        ,{
+            "path" : "pages/address/address",
+            "style" : {
+				"navigationBarBackgroundColor": "#F8F8F8",
+				"navigationBarTextStyle": "black",
+				"navigationBarTitleText": "我的地址"
+			}
+        },{
+			"path" : "pages/address/add",
+			"style" : {
+				"navigationBarBackgroundColor": "#F8F8F8",
+				"navigationBarTextStyle": "black",
+				"navigationBarTitleText": "添加地址"
+			}
+		},{
+			"path" : "pages/address/edit",
+			"style" : {
+				"navigationBarBackgroundColor": "#F8F8F8",
+				"navigationBarTextStyle": "black",
+				"navigationBarTitleText": "修改地址"
+			}
+		}
     ],
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
