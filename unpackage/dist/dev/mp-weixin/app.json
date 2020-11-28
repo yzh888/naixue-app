@@ -3,7 +3,8 @@
     "pages/index/index",
     "pages/menu/menu",
     "pages/take-foods/take-foods",
-    "pages/mine/mine"
+    "pages/mine/mine",
+    "pages/login/login"
   ],
   "subPackages": [],
   "window": {
@@ -44,5 +45,6 @@
       }
     ]
   },
-  "usingComponents": {}
+  "usingComponents": {},
+  "sitemapLocation": "sitemap88.json"
 }

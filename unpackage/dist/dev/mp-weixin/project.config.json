@@ -9,23 +9,21 @@
   },
   "compileType": "miniprogram",
   "libVersion": "",
-  "appid": "wxd4f8f5af3a2ee480",
+  "appid": "wxd5a1a667410a08db",
   "projectname": "naixue-app",
+  "simulatorType": "wechat",
+  "simulatorPluginLibVersion": {},
   "condition": {
     "search": {
-      "current": -1,
       "list": []
     },
     "conversation": {
-      "current": -1,
       "list": []
     },
     "game": {
-      "current": -1,
       "list": []
     },
     "miniprogram": {
-      "current": -1,
       "list": []
     }
   }
