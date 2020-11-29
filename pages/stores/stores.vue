@@ -20,12 +20,13 @@
 						<view class="store-status">营业中</view>
 					</view>
 					<view class="store-content">
-						<view class="store-distance">距离您{{ store.distance }}km</view>
+						<!-- <view class="store-distance">距离您{{ store.distance }}km</view> -->
+						<view class="store-distance">距离您16.9km</view>
 						<text class="store-text">{{ store.street }}</text>
-						<text class="store-text">营业时间：10：00-22:30</text>
+						<text class="store-text">营业时间：10:00-22:30</text>
 					</view>
 				</view>
-				<view class="store-rigth">
+				<view class="store-right">
 					<view class="look">去看看</view>
 					<view class="icon">
 						<view class="round"><image src="../../static/images/store/store-tel.png"></image></view>
