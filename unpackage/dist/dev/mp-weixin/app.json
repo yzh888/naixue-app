@@ -1,5 +1,6 @@
 {
   "pages": [
+    "pages/stores/stores",
     "pages/index/index",
     "pages/menu/menu",
     "pages/take-foods/take-foods",
@@ -48,5 +49,11 @@
       }
     ]
   },
-  "usingComponents": {}
+  "permission": {
+    "scope.userLocation": {
+      "desc": "查找附近门店"
+    }
+  },
+  "usingComponents": {},
+  "sitemapLocation": "sitemap61.json"
 }

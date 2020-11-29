@@ -62,7 +62,12 @@
             "urlCheck" : false,
             "minified" : false
         },
-        "usingComponents" : true
+        "usingComponents" : true,
+        "permission" : {
+            "scope.userLocation" : {
+                "desc" : "查找附近门店"
+            }
+        }
     },
     "mp-alipay" : {
         "usingComponents" : true
