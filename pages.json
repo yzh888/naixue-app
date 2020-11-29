@@ -1,13 +1,6 @@
 {
 	"pages": [
-		{
-			"path":"pages/stores/stores",
-			"style":{
-				"navigationBarBackgroundColor":"#F8F8F8",
-				"navigationBarTextStyle":"black",
-				"navigationBarTitleText":"选择门店"
-			}
-		},
+		
 		{
 			"path": "pages/index/index",
 			"style": {
@@ -64,6 +57,14 @@
 				"navigationBarTextStyle": "black",
 				"navigationBarTitleText": "修改地址"
 			}
+		},
+		{
+			"path":"pages/stores/stores",
+			"style":{
+				"navigationBarBackgroundColor":"#F8F8F8",
+				"navigationBarTextStyle":"black",
+				"navigationBarTitleText":"选择门店"
+			}
 		}
         // ,{
         //     "path" : "pages/stores/stores",
@@ -74,6 +75,15 @@
         //     }
             
         //}
+        ,{
+            "path" : "pages/pay/pay",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "",
+                "enablePullDownRefresh": false
+            }
+            
+        }
     ],
 	"globalStyle": {
 		"navigationBarTextStyle": "black",

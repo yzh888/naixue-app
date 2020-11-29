@@ -10,11 +10,11 @@
 		</view>
 		<view class="content">
 			<view class="entrance">
-				<view class="item">
-					<image src="../../static/images/index/zq.png" class="icon"></image>
+				<view class="item" @tap="takein">
+					<image src="../../static/images/index/zq.png" class="icon" ></image>
 					<view class="title">自取</view>
 				</view>
-				<view class="item">
+				<view class="item" @tap="takeout">
 					<image src="../../static/images/index/wm.png" class="icon"></image>
 					<view class="title">外卖</view>
 				</view>
@@ -95,7 +95,30 @@ export default {
 		...mapState(['isLogin', 'orderType', 'userInfo', 'chooseStore'])
 	},
 	onLoad() {},
-	methods: {}
+	methods: {
+		takein(){
+			if(JSON.stringify(this.chooseStore) === '{}'){
+				uni.navigateTo({
+					url:'../stores/stores'
+				});
+			}
+			this.$store.commit('SET_ORDERTYPE','takein');
+			uni.switchTab({
+				url:'../menu/menu'
+			});
+		},
+		takeout(){
+			if(!this.isLogin){
+				uni.navigateTo({
+					url:'/pages/login/login'
+				});
+			}else{
+				uni.navigateTo({
+					url:'/pages/address/address?is_choose=true'
+				});
+			}
+		}
+	}
 };
 </script>
 
