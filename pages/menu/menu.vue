@@ -899,7 +899,7 @@ export default {
 				}, 0);
 		},
 		menuCartNum() {
-		      return id =>
+		    return id =>
 		        this.cart.reduce((acc, cur) => {
 		          if (cur.cate_id === id) {
 		            return (acc += cur.number);
