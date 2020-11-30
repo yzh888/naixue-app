@@ -1,7 +1,30 @@
 <template>
-	<view>
-		
-	</view>
+  <view class="container h-100 overflow-hidden">
+    <view class="textarea">
+      <textarea 
+      placeholder-class="text-color-assist font-size-base"
+       v-model="remark"
+       class="bg-white w-100 border-box font-size-base remark"
+       :class="{'text-color-danger':remarkLength>50,'text-color-assist':remarkLength<=50}"
+       placeholder="请填写备注信息" 
+       focus />
+       <view class="tips"
+       :class="{'text-color-danger':remarkLength>50,'text-color-assist':remarkLength<=50}">
+         {{remarkLength}}/50
+       </view>
+    </view>
+    <view class="d-flex font-size-base text-color-assist" style="margin: 40rpx 0;">
+      快捷输入
+    </view>
+    <view class="quick-inputs d-flex flex-wrap justify-content-start">
+      <view class="quick-input" v-for="(item,index) in quickInputs" :key="index" @tap="handleQuickInput(item)">
+        {{item}}
+      </view>
+    </view>
+    <view class="d-flex just-content-center align-items-center" style="margin-top: 60rpx;">
+      <button type="primary" class="submit-btn font-size-base" @tap="submit">完成</button>
+    </view>
+  </view>
 </template>
 
 <script>
