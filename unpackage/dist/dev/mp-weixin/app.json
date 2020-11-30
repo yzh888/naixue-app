@@ -56,5 +56,6 @@
       "desc": "查找附近门店"
     }
   },
-  "usingComponents": {}
+  "usingComponents": {},
+  "sitemapLocation": "sitemap26.json"
 }

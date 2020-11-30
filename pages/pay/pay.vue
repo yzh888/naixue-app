@@ -338,7 +338,7 @@
 			pay(){
 				uni.removeStorageSync('cart');
 				uni.reLaunch({
-					url:'/pages/take-foods/take-foods?order_id=' + ""
+					url:'/pages/take-foods/take-foods?order_id=' + "1606750243447e020b"
 				});
 			}		}	};</script>
 
