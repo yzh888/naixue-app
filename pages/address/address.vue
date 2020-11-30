@@ -102,7 +102,7 @@ export default {
 			uni.showModal({
 				title:'提示',
 				content:'确定要删除？',
-				success:res=> {
+				success: res=> {
 					if(res.confirm){
 						return uniCloud
 						.callFunction({
