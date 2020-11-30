@@ -20,8 +20,7 @@
 						<view class="store-status">营业中</view>
 					</view>
 					<view class="store-content">
-						<!-- <view class="store-distance">距离您{{ store.distance }}km</view> -->
-						<view class="store-distance">距离您16.9km</view>
+						<view class="store-distance">距离您{{ store.distance }}km</view>
 						<text class="store-text">{{ store.street }}</text>
 						<text class="store-text">营业时间：10:00-22:30</text>
 					</view>
@@ -76,7 +75,7 @@ export default {
 							let temp = [];
 							let l = resStore.result.length;
 							if (l >= 1) {
-								for (let i = 0; i < 1; i++) {
+								for (let i = 0; i < l; i++) {
 									let element = resStore.result[i];
 									let d = this.distance(element.latitude, element.longitude, la1, lo1);
 									element.distance = d;

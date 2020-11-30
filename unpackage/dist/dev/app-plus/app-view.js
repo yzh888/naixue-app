@@ -6633,7 +6633,7 @@ var render = function() {
                           staticClass: _vm._$g("11-" + $30, "sc"),
                           attrs: { _i: "11-" + $30 }
                         },
-                        [_vm._v("距离您16.9km")]
+                        [_vm._v("距离您" + _vm._$g("11-" + $30, "t0-0") + "km")]
                       ),
                       _c(
                         "v-uni-text",
